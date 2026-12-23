@@ -162,9 +162,8 @@ engineer:
   <br/><br/>
 
   <!-- Contribution Activity Graph -->
-  <a href="https://github.com/Diyali14">
-    <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Diyali14&bg_color=0D1117&color=B9A0FF&line=9B7BEA&point=E6EDF3&area=true&area_color=9B7BEA&hide_border=false&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
-  </a>
+  <!-- Contribution Streak & Activity -->
+  <img width="48%" src="https://streak-stats.demolab.com?user=Diyali14&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=B9A0FF&fire=B9A0FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=B9A0FF&sideLabels=9B7BEA&dates=8B949E" alt="GitHub Contribution Streak" />
 
   <br/><br/>
 
