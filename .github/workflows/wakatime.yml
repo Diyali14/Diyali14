@@ -1,0 +1,21 @@
+name: Update WakaTime Stats (Optional)
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    if: ${{ secrets.WAKATIME_API_KEY != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: athul/waka-readme@v0.2.3
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: "true"
+          COMMIT_MESSAGE: "chore: update WakaTime coding stats"

@@ -1,0 +1,12 @@
+<svg width="1000" height="90" viewBox="0 0 1000 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#9B7BEA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 45 Q 250 10, 500 45 T 1000 45 L 1000 90 L 0 90 Z" fill="url(#waveGrad)"/>
+  <path d="M0 55 Q 250 25, 500 55 T 1000 55" stroke="#B9A0FF" stroke-width="1.5" stroke-opacity="0.6" fill="none"/>
+  <text x="500" y="76" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.2">BUILT WITH PRECISION · DIYALI MUKHERJEE · KOLKATA, IN</text>
+</svg>
